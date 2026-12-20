@@ -2,20 +2,20 @@
 
 ## Commits
 
-Alle Commits folgen [Conventional Commits](https://www.conventionalcommits.org/):
+All commits follow [Conventional Commits](https://www.conventionalcommits.org/):
 
 ```
 <type>[optional scope]: <description>
 ```
 
-- Typen: `feat`, `fix`, `docs`, `ci`, `chore`, `refactor`, `test`, `build`, `perf`, `style`, `revert`
-- Breaking Changes mit `!` nach dem Typ (z. B. `feat!: ...`) oder mit dem Footer `BREAKING CHANGE: ...` kennzeichnen.
-- Beschreibung im Imperativ, kleingeschrieben, ohne Punkt am Ende.
-- Ein Commit pro logischer Änderung.
+- Types: `feat`, `fix`, `docs`, `ci`, `chore`, `refactor`, `test`, `build`, `perf`, `style`, `revert`
+- Mark breaking changes with `!` after the type (e.g. `feat!: ...`) or with a `BREAKING CHANGE: ...` footer.
+- Description in imperative mood, lowercase, no trailing period.
+- One commit per logical change.
 
-## Prüfen
+## Validation
 
-Nach Änderungen an `default.json` oder `renovate.json`:
+After changing `default.json` or `renovate.json`, run:
 
 ```sh
 npx --package renovate renovate-config-validator default.json renovate.json
