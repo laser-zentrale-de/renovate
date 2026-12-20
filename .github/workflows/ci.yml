@@ -12,6 +12,6 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - uses: jdx/mise-action@v3
       - run: npx --yes --package renovate renovate-config-validator default.json renovate.json
