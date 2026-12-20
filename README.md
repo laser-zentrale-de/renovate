@@ -1,20 +1,26 @@
-# renovate
+# Renovate
 
-Central [Renovate](https://docs.renovatebot.com/) runner and shared configuration for the `laser-zentrale-de` organization.
+Central [Renovate](https://docs.renovatebot.com/) runner and shared
+configuration for the `laser-zentrale-de` organization.
 
 ## How it works
 
-- `.github/workflows/renovate.yml` runs monthly (1st of the month, 03:00 UTC) or manually via `workflow_dispatch`.
-- Renovate authenticates via a GitHub App and autodiscovers all repositories in the organization.
-- Only repositories with a `renovate.json` receive update PRs. All others get a one-time onboarding PR.
+- `.github/workflows/renovate.yml` runs monthly (1st of the month, 03:00 UTC) or
+  manually via `workflow_dispatch`.
+- Renovate authenticates via a GitHub App and autodiscovers all repositories in
+  the organization.
+- Only repositories with a `renovate.json` receive update PRs. All others get a
+  one-time onboarding PR.
 
 ## Requirements
 
-- Organization variable `RENOVATE_APP_ID` and organization secret `RENOVATE_APP_PRIVATE_KEY`, both accessible to this repository.
+- Organization variable `RENOVATE_APP_ID` and organization secret
+  `RENOVATE_APP_PRIVATE_KEY`, both accessible to this repository.
 - The GitHub App has access to the target repositories with these permissions:
   - Contents, Pull requests, Issues, Workflows: read and write
   - Checks, Commit statuses, Metadata: read
-- For automerge in a target repository: "Allow auto-merge" is enabled and the CI checks are configured as required status checks.
+- For automerge in a target repository: "Allow auto-merge" is enabled and the CI
+  checks are configured as required status checks.
 
 ## Shared configuration
 
@@ -33,7 +39,8 @@ In a target repository, this `renovate.json` is enough:
 }
 ```
 
-Add rules that only apply to one repository there, e.g. `"nix": { "enabled": false }`.
+Add rules that only apply to one repository there, e.g.
+`"nix": { "enabled": false }`.
 
 ## Validating the configuration
 
