@@ -1,5 +1,8 @@
 # Renovate
 
+[![CI](https://github.com/laser-zentrale-de/renovate/actions/workflows/ci.yml/badge.svg)](https://github.com/laser-zentrale-de/renovate/actions/workflows/ci.yml)
+[![Renovate](https://github.com/laser-zentrale-de/renovate/actions/workflows/renovate.yml/badge.svg)](https://github.com/laser-zentrale-de/renovate/actions/workflows/renovate.yml)
+
 Central [Renovate](https://docs.renovatebot.com/) runner and shared
 configuration for the `laser-zentrale-de` organization.
 
