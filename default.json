@@ -9,6 +9,12 @@
       "groupSlug": "all-minor-patch",
       "automerge": true,
       "automergeType": "pr"
+    },
+    {
+      "description": "Group major updates into one PR without automerge",
+      "matchUpdateTypes": ["major"],
+      "groupName": "all major dependencies",
+      "groupSlug": "all-major"
     }
   ]
 }

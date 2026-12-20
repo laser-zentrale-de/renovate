@@ -31,7 +31,7 @@ configuration for the `laser-zentrale-de` organization.
 
 - Base: `config:recommended`
 - Minor, patch, pin, and digest updates are grouped into one PR and automerged.
-- Major updates come as separate PRs without automerge.
+- Major updates are grouped into one PR without automerge.
 
 In a target repository, this `renovate.json` is enough:
 
